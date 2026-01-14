@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <!-- Shield -->
+  <path d="M50 5 L90 20 L90 50 C90 75 70 90 50 95 C30 90 10 75 10 50 L10 20 Z" fill="#6B7280" stroke="#4B5563" stroke-width="2"/>
+  
+  <!-- Inner shield highlight -->
+  <path d="M50 12 L82 24 L82 50 C82 70 65 82 50 87 C35 82 18 70 18 50 L18 24 Z" fill="#9CA3AF"/>
+  
+  <!-- Person circle (head) -->
+  <circle cx="72" cy="72" r="22" fill="white" stroke="#4B5563" stroke-width="2"/>
+  <circle cx="72" cy="65" r="8" fill="#4B5563"/>
+  
+  <!-- Person body -->
+  <path d="M58 85 C58 77 64 72 72 72 C80 72 86 77 86 85" fill="#4B5563"/>
+</svg>
